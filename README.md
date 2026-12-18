@@ -36,14 +36,14 @@ Preview only: add `?today=7` to any page address to see it as a Day 7 patient. W
 
 | Day | Sent with | Text |
 |---|---|---|
-| Day 0 | Sent at discharge, with the Day 0 email | Juniper Hill Oral Surgery: Hi Adam, it was a pleasure to take care of you today. Your recovery videos and reminders for today are here: juniperhill.hirenelva.com/r/7KQ2 Questions? Call Nelva at (XXX) XXX-XXXX. Medical emergency? Call 911. |
-| Day 3 | With the Day 3 email | Juniper Hill Oral Surgery: Hi Adam, today and tomorrow are the peak of swelling and discomfort. Your tips for today and a short video: juniperhill.hirenelva.com/r/7KQ2 |
-| Day 7 | With the 1 week email | Juniper Hill Oral Surgery: Hi Adam, you made it to 1 week! If you received an irrigation syringe, start using it today. Steps and video: juniperhill.hirenelva.com/r/7KQ2 |
-| Day 10 | With the Day 10 email | Juniper Hill Oral Surgery: Hi Adam, we care very much about the experience you had. Could you take a minute to leave us a review? juniperhill.hirenelva.com/r/7KQ2 |
+| Day 0 | Sent at discharge, with the Day 0 email | Juniper Hill Oral Surgery: Hi Adam, it was a pleasure to take care of you today. Your recovery videos and reminders for today are here: juniperhill.hirenelva.com/r/7KQ2 Questions? Call Nelva at (XXX) XXX-XXXX. Medical emergency? Call 911. Reply STOP to opt out. |
+| Day 3 | With the Day 3 email | Juniper Hill Oral Surgery: Hi Adam, today and tomorrow are the peak of swelling and discomfort. Your tips for today and a short video: juniperhill.hirenelva.com/r/7KQ2 Reply STOP to opt out. |
+| Day 7 | With the 1 week email | Juniper Hill Oral Surgery: Hi Adam, you made it to 1 week! If you received an irrigation syringe, start using it today. Steps and video: juniperhill.hirenelva.com/r/7KQ2 Reply STOP to opt out. |
+| Day 10 | With the Day 10 email | Juniper Hill Oral Surgery: Hi Adam, we care very much about the experience you had. Could you take a minute to leave us a review? juniperhill.hirenelva.com/r/7KQ2 Reply STOP to opt out. |
 
 `juniperhill.hirenelva.com/r/7KQ2` is a placeholder. Each patient gets a unique, unguessable link on the practice's Nelva subdomain.
 
-To check before going live: most US texting rules require an opt-out line (for example "Reply STOP to opt out"), about 25 more characters per text.
+Every text ends with "Reply STOP to opt out", as US texting rules require. Nelva must honor STOP replies.
 
 ## Notes for production
 
